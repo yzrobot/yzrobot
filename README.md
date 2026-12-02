@@ -1,4 +1,4 @@
-### Hi there 👋 :robot:
+### Some things are destined to exit the stage of history... Let us pause time at November 12, 2026.
 
 <!--
 **yzrobot/yzrobot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,5 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-![Zhi's Github stats](https://awesome-github-stats.azurewebsites.net/user-stats/yzrobot?cardType=level)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yzrobot&langs_count=3&role=OWNER)
+![GitHub20261112.png](GitHub20261112.png)
